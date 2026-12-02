@@ -14,7 +14,7 @@ Installer **Proxmox VE**, un hyperviseur de type 1, dans une VM VMware Workstati
 |---|---|
 | Logiciel | Proxmox VE 9.3 (basé sur Debian, gratuit et open source) |
 | Machine | VM VMware Workstation · 4 cœurs, 4 Go RAM, disque 100 Go SATA, NAT |
-| Contexte | TP BTS SIO SISR, H3 Hitema, décembre 2026 |
+| Contexte | TP BTS SIO SISR, H3 Hitema, mai 2026 |
 | Compétences | 5.2 Déployer un service · 6.1 Mettre en place son environnement d'apprentissage |
 
 ## 🧭 Les 22 étapes en 5 temps
